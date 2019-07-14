@@ -34,7 +34,11 @@ If the text should be encountered more often. You can leave it all the way to th
 TurnTags are fun. These set temporary tags on the target and last until the next time that player is the victim of an attack, or until their turn starts. They can be used to essentially combo texts. These include tags like "tt_groin_exposed" which could be used for a text where the attacker pulls the target's pants down. And then another text can use the "targetGroinExposed" condition to do something to the target's exposed groin. You can technically add your own tags here, but then you'll have to write your own conditions.
 
 ### MetaTags
-These are primarily used to give NPCs more info about what just occurred for roleplay reasons. Basically add any me_* tags that apply to what just happened in your text. You can add your own custom ones as well, just remember to begin with "me_". They aren't set anywhere, only included in the text event itself.
+These are used to give NPCs context about your text for roleplay reasons. Basically add any me_* tags that apply to what just happened in your text. You can add your own custom ones as well, just remember to begin with "me_". They aren't set anywhere, only included in the text event itself. In our example we'll use:
+
+* me_punch - Text described a punch
+* me_painful - Text described a painful action
+* me_slot_breasts - Text described an action taken against breasts
 
 ### Armor Slot
 This is primarily used for punches and heavy hits. If you set it, it will play a special taking damage sound when hit in that armor slot based on armor type. Ex a clunk when hit in a chestplate. In this case it would be set to upperBody.
